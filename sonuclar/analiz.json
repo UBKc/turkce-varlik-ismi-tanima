@@ -1,0 +1,70 @@
+{
+  "CRF": {
+    "test_f1": 0.8607,
+    "gruplar": {
+      "egitimde_gorulen": [
+        0.9615,
+        7046
+      ],
+      "egitimde_gorulmeyen": [
+        0.7533,
+        6541
+      ],
+      "kesmeli": [
+        0.8208,
+        2243
+      ],
+      "tek_kelime": [
+        0.819,
+        4660
+      ],
+      "uc_kelime_ve_uzun": [
+        0.8619,
+        3912
+      ]
+    },
+    "hata": {
+      "dogru": 11595,
+      "tur_yanlis": 770,
+      "sinir_yanlis": 786,
+      "kacan": 436,
+      "fazladan": 293
+    }
+  },
+  "BERTurk": {
+    "test_f1": 0.9216,
+    "gruplar": {
+      "egitimde_gorulen": [
+        0.975,
+        7046
+      ],
+      "egitimde_gorulmeyen": [
+        0.8659,
+        6541
+      ],
+      "kesmeli": [
+        0.9356,
+        2243
+      ],
+      "tek_kelime": [
+        0.8908,
+        4660
+      ],
+      "uc_kelime_ve_uzun": [
+        0.9204,
+        3912
+      ]
+    },
+    "hata": {
+      "dogru": 12624,
+      "tur_yanlis": 506,
+      "sinir_yanlis": 344,
+      "kacan": 113,
+      "fazladan": 223
+    }
+  },
+  "sadece_berturk_dogru": 1316,
+  "sadece_crf_dogru": 287,
+  "ikisi_de_kacirdi": 676,
+  "test_varlik": 13587
+}

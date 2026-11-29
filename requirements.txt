@@ -1,0 +1,8 @@
+torch
+transformers
+seqeval
+sklearn-crfsuite
+pandas
+pyarrow
+matplotlib
+numpy

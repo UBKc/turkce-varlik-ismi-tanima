@@ -1,0 +1,22 @@
+{
+  "test_f1": 0.9216,
+  "tur": {
+    "PER": 0.9449,
+    "ORG": 0.8931,
+    "LOC": 0.9242
+  },
+  "dogrulama_f1_epoch": [
+    0.903,
+    0.9187,
+    0.9259
+  ],
+  "en_iyi_epoch": 3,
+  "egitim_dk": 13.1,
+  "cumle_basina_ms": 3.143,
+  "batch": 16,
+  "lr": 3e-05,
+  "epoch": 3,
+  "uzunluk": 128,
+  "seed": 0,
+  "cihaz": "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+}

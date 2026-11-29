@@ -1,0 +1,149 @@
+Yönetim merkezi , en büyük kenti ve eski merkezi Ahmedabad yakınlarındaki Gandhinagar'dır .
+  gercek   Ahmedabad[LOC], Gandhinagar'dır[LOC]
+  CRF      Ahmedabad[LOC]
+  BERTurk  Ahmedabad[LOC], Gandhinagar'dır[LOC]
+
+Dallas ( dizi , 2012 ) , 2012'de çekilmeye başlanan yeniden yapım televizyon dizisi .
+  gercek   Dallas ( dizi , 2012 )[ORG]
+  CRF      Dallas ( dizi , 2012[ORG]
+  BERTurk  Dallas ( dizi , 2012 )[ORG]
+
+YÖNLENDİRME Office of Film and Literature Classification ( Avustralya )
+  gercek   Office of Film and Literature Classification ( Avustralya )[ORG]
+  CRF      Office of Film and Literature Classification[ORG], Avustralya[LOC]
+  BERTurk  Office of Film and Literature Classification ( Avustralya )[ORG]
+
+Çanakkale ile ilgili iki yasa teklifi , iki TBMM Araştırma önergesi , otuz dört yazılı , iki sözlü soru önergesi vererek Çanakkale’nin sorunlarını TBMM’ye taşıdı .
+  gercek   Çanakkale[LOC], TBMM[ORG], Çanakkale’nin[LOC], TBMM’ye[ORG]
+  CRF      Çanakkale[LOC], TBMM[ORG], TBMM’ye[ORG]
+  BERTurk  Çanakkale[LOC], TBMM[ORG], Çanakkale’nin[LOC], TBMM’ye[ORG]
+
+Bazı şarkılarda Arabesk tınıları vardır .
+  gercek   Arabesk[ORG]
+  CRF      
+  BERTurk  Arabesk[ORG]
+
+Dosya : Kızıl geyik , ''Cervus elaphus ''
+  gercek   Kızıl geyik[LOC]
+  CRF      
+  BERTurk  Kızıl geyik[LOC]
+
+Ayrıca , orijinali Tupac Shakur ve Outlawz grubuna ait olan bu şarkının farklı versiyonları da çıkmıştır .
+  gercek   Tupac Shakur[PER], Outlawz[ORG]
+  CRF      Tupac Shakur[PER], Outlawz[LOC]
+  BERTurk  Tupac Shakur[ORG], Outlawz[ORG]
+
+The Cranberries – `` Zombie ''
+  gercek   The Cranberries[ORG], Zombie[ORG]
+  CRF      The Cranberries[ORG]
+  BERTurk  The Cranberries[ORG], Zombie[ORG]
+
+Klazomenai , Urla sınırları içindedir
+  gercek   Klazomenai[LOC], Urla[LOC]
+  CRF      Klazomenai[LOC]
+  BERTurk  Klazomenai[LOC], Urla[LOC]
+
+Yeni Dalga akımının büyükannesi '' diye de anılır .
+  gercek   Yeni Dalga[ORG]
+  CRF      Yeni Dalga[PER]
+  BERTurk  Yeni Dalga[ORG]
+
+Eminem - Space Bound
+  gercek   Eminem[PER], Space Bound[ORG]
+  CRF      Eminem[PER], Space Bound[PER]
+  BERTurk  Eminem[PER], Space Bound[ORG]
+
+Çeşitli şehir-devletleri Nil boyunca meydana çıkmıştır .
+  gercek   Nil[LOC]
+  CRF      
+  BERTurk  Nil[LOC]
+
+William Christie ( astronom )
+  gercek   William Christie ( astronom )[PER]
+  CRF      William Christie[PER]
+  BERTurk  William Christie ( astronom )[PER]
+
+Sébastien Loeb ( Citroën )
+  gercek   Sébastien Loeb[PER], Citroën[ORG]
+  CRF      Sébastien Loeb[PER]
+  BERTurk  Sébastien Loeb[PER], Citroën[ORG]
+
+'' ' Kolombiya '' ' :
+  gercek   Kolombiya[LOC]
+  CRF      ' Kolombiya[ORG]
+  BERTurk  Kolombiya[LOC]
+
+Yaygın olduğu eyalet Los Santos'dur .
+  gercek   Los Santos'dur[ORG]
+  CRF      Los Santos'dur[LOC]
+  BERTurk  Los Santos'dur[LOC]
+
+YÖNLENDİRME 1996 UEFA Intertoto Kupası
+  gercek   1996 UEFA Intertoto Kupası[LOC]
+  CRF      1996 UEFA Intertoto Kupası[ORG]
+  BERTurk  1996 UEFA Intertoto Kupası[ORG]
+
+' '' Beşiktaş '' '
+  gercek   Beşiktaş[LOC]
+  CRF      Beşiktaş[ORG]
+  BERTurk  Beşiktaş[ORG]
+
+Sağlık ocağı 3 km uzaktaki olukyanı köyünde vardır .
+  gercek   Sağlık ocağı 3 km uzaktaki olukyanı köyünde vardır[ORG]
+  CRF      Sağlık ocağı[ORG]
+  BERTurk  Sağlık ocağı[ORG], olukyanı[LOC]
+
+YÖNLENDİRME Hollanda Birleşik Krallığı
+  gercek   Hollanda Birleşik Krallığı[ORG]
+  CRF      Hollanda Birleşik Krallığı[LOC]
+  BERTurk  Hollanda Birleşik Krallığı[LOC]
+
+( Levent iş merkezleri , Nisan-2014 . ) ]]
+  gercek   Levent iş merkezleri[LOC]
+  CRF      
+  BERTurk  Levent[LOC]
+
+Maçtan birkaç gün önce , İspanya'ya takımının üçüncü golünü atarak , skoru 3-1'e getirmişti .
+  gercek   İspanya'ya[ORG]
+  CRF      İspanya'ya[LOC]
+  BERTurk  İspanya'ya[LOC]
+
+1998 - Güney Kore , Japonya , Suudi Arabistan , İran
+  gercek   1998[ORG], Güney Kore[ORG], Japonya[ORG], Suudi Arabistan[ORG], İran[ORG]
+  CRF      1998[LOC], Güney Kore[LOC], Japonya[LOC], Suudi Arabistan[LOC], İran[LOC]
+  BERTurk  Güney Kore[LOC], Japonya[LOC], Suudi Arabistan[LOC], İran[LOC]
+
+İstanbul Sadberk Hanım Müzesi'nin başkanlığını yaptı .
+  gercek   İstanbul[LOC], Sadberk Hanım Müzesi'nin[ORG]
+  CRF      İstanbul Sadberk Hanım Müzesi'nin[ORG]
+  BERTurk  İstanbul Sadberk Hanım Müzesi'nin[ORG]
+
+Özel idarî bölgeler ( 特别行政区 ''tèbié xíngzhèngqū '' ) , yüksek derecede özerkliğe sahip ve kendi kendini yöneten bölgelerdir .
+  gercek   Özel idarî bölgeler[ORG]
+  CRF      
+  BERTurk  
+
+Teodora Komnini ( Avusturya düşesi )
+  gercek   Teodora Komnini ( Avusturya düşesi )[PER]
+  CRF      Teodora Komnini ( Avusturya düşesi )[ORG]
+  BERTurk  Teodora Komnini ([PER], Avusturya[ORG], düşesi )[PER]
+
+Ancak Uzak Doğu'da Japonya hükûmeti izin vermediği için savaş tutsaklarının durumu vahim oldu .
+  gercek   Uzak Doğu'da[LOC], Japonya hükûmeti[LOC]
+  CRF      Doğu'da[LOC], Japonya[LOC]
+  BERTurk  Uzak Doğu'da[LOC], Japonya[LOC]
+
+Ian McKellen ... . Eric Lehnsherr / Magneto
+  gercek   Ian McKellen[PER], Eric Lehnsherr / Magneto[PER]
+  CRF      Ian McKellen[PER], Eric Lehnsherr[PER], Magneto[LOC]
+  BERTurk  Ian McKellen[PER], Eric Lehnsherr[PER]
+
+Tapınak Şövalyeleri ve Hospitalier Şövalyeleri'nin tutumları daha karışıktı .
+  gercek   Tapınak Şövalyeleri[ORG], Hospitalier Şövalyeleri'nin[LOC]
+  CRF      Tapınak Şövalyeleri[ORG], Hospitalier Şövalyeleri'nin[PER]
+  BERTurk  Tapınak Şövalyeleri[ORG], Hospitalier Şövalyeleri'nin[ORG]
+
+Jüstinianus'un 562 yılında yaptırdığı Beşköprü ]]
+  gercek   Beşköprü[ORG]
+  CRF      Jüstinianus'un[PER]
+  BERTurk  Beşköprü[LOC]
