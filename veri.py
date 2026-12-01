@@ -11,5 +11,5 @@ def oku(bolum):
 
 
 def kucuk(s):
-    # python lower() I harfini i yapiyor, turkcede dogrusu ı
+    # python lower() I harfini i yapiyor, turkcede dogrusu noktasiz i
     return s.replace("I", "ı").replace("İ", "i").lower()
