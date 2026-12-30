@@ -35,11 +35,13 @@ Test setinde (10.000 cümle, 13.587 varlık):
 
 | Yöntem | F1 | Kişi | Yer | Kurum | Eğitim | Cümle başına |
 |---|---|---|---|---|---|---|
-| CRF | 0,861 | 0,892 | 0,858 | 0,828 | 51 sn (işlemci) | 0,07 ms |
+| CRF | 0,861 | 0,892 | 0,858 | 0,828 | 51 sn (işlemci) | 0,07 ms (özellik çıkarma hariç) |
 | **BERTurk** (seed 0) | **0,922** | **0,945** | **0,924** | **0,893** | 13 dk (RTX 3050 Ti) | 3,1 ms |
 | BERTurk (seed 1) | 0,922 | 0,945 | 0,924 | 0,895 | | |
 
 BERTurk'ü farklı seed ile ikinci kez eğittim, test F1 0,9216 ve 0,9222 çıktı. CRF'i ikinci kez çalıştırınca birebir aynı sonucu verdi.
+
+WikiANN'de 10.000 test cümlesinin 1.306'sı eğitim setinde de birebir geçiyor. Veriyi hazır bölmesiyle kullandığım için yukarıdaki tabloda onlar da var. Bu cümleleri çıkarınca F1 CRF'te 0,843'e, BERTurk'te iki seed'de de 0,913'e iniyor. Aradaki fark 6,1 puandan 7,0 puana çıkıyor, yani sıralama değişmiyor.
 
 Alt gruplara göre F1:
 
@@ -69,7 +71,7 @@ Hata türleri (test, 13.587 varlık):
 - **Türkçe ekler CRF'i zorluyor.** Kesme işaretli isimlerde fark 11,5 puan. Kesmeden önceki kısmı ayrı özellik yapmama rağmen CRF yine geride kaldı.
 - **CRF'in en büyük sorunu sınırlar.** Sınırı yanlış bulunan isim sayısı CRF'te 786, BERTurk'te 344. Örneğin "Dallas ( dizi , 2012 )" adını CRF kapanış parantezinden önce kesiyor.
 - **BERTurk'ün en büyük hata kalemi tür karışıklığı** (506 isim). Örneklerde gördüğüm kadarıyla yeri doğru bulup türü karıştırıyor: "Tupac Shakur"u kurum diye etiketledi. Etiketlerin otomatik üretilmiş olması da bu kalemi büyütüyor olabilir (bu benim tahminim).
-- **Hız farkı büyük.** CRF işlemcide cümle başına 0,07 ms, BERTurk ekran kartında 64'lük gruplarla yaklaşık 2-3 ms (iki çalıştırmada 3,1 ve 1,9 ms; farklı donanımlar, birebir karşılaştırma değil).
+- **Hız farkı büyük.** CRF işlemcide cümle başına 0,07 ms (özellik çıkarma hariç, onu ayrıca ölçmedim), BERTurk ekran kartında 64'lük gruplarla yaklaşık 2-3 ms (iki çalıştırmada 3,1 ve 1,9 ms; farklı donanımlar, birebir karşılaştırma değil).
 
 ## Yaptığım hatalar
 
@@ -92,6 +94,7 @@ Hata türleri (test, 13.587 varlık):
 ## Çalıştırma
 
 ```
+pip install torch --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
 python veri_indir.py
 python crf.py
@@ -100,8 +103,10 @@ python berturk.py --seed 1 --kayit model/berturk_ner_s1 --ek _s1
 python analiz.py
 ```
 
+İlk satır PyTorch'un ekran kartı (CUDA) sürümünü kuruyor; Windows'ta sadece `requirements.txt` ile kurulunca işlemci sürümü geliyor. `berturk.py` ekran kartı bulamazsa işlemciye geçiyor ama eğitim çok yavaş olur.
+
 `berturk.py` eğitilmiş modeli `model/` klasörüne kaydediyor (yaklaşık 440 MB, GitHub'a koymadım).
 
 ## Lisans
 
-Kod MIT. WikiANN'in lisansı Hugging Face kartında belirtilmemiş ("unknown"); veriyi bu repoya koymadım, `veri_indir.py` ile indiriliyor. BERTurk MIT lisanslı.
+Kod MIT. WikiANN'in lisansı Hugging Face kartında belirtilmemiş ("unknown"); veriyi bu repoya koymadım (`sonuclar/ornekler.txt`'deki 30 örnek cümle hariç), `veri_indir.py` ile indiriliyor. BERTurk MIT lisanslı.

@@ -66,5 +66,11 @@
   "sadece_berturk_dogru": 1316,
   "sadece_crf_dogru": 287,
   "ikisi_de_kacirdi": 676,
-  "test_varlik": 13587
+  "test_varlik": 13587,
+  "ortak_cumlesiz": {
+    "ortak_cumle": 1306,
+    "CRF": 0.8425,
+    "BERTurk": 0.913,
+    "BERTurk_s1": 0.9131
+  }
 }

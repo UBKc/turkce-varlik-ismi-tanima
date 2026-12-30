@@ -70,6 +70,13 @@ if __name__ == "__main__":
     sonuc["sadece_crf_dogru"] = len((gv & cv) - bv)
     sonuc["ikisi_de_kacirdi"] = len(gv - bv - cv)
     sonuc["test_varlik"] = len(gv)
+    # bazi test cumleleri egitimde de birebir geciyor, onlari cikarinca f1 ne oluyor diye bakiyorum
+    egitim_cumle = {" ".join(c) for c in xe}
+    yeni = [i for i, c in enumerate(xt) if " ".join(c) not in egitim_cumle]
+    s1 = json.loads(Path("sonuclar/tahmin_berturk_s1.json").read_text(encoding="utf-8"))
+    sonuc["ortak_cumlesiz"] = {"ortak_cumle": len(xt) - len(yeni)}
+    for ad, p in [*tahminler.items(), ("BERTurk_s1", s1)]:
+        sonuc["ortak_cumlesiz"][ad] = round(f1_score([yt[i] for i in yeni], [p[i] for i in yeni]), 4)
     Path("sonuclar/analiz.json").write_text(json.dumps(sonuc, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(sonuc, ensure_ascii=False, indent=1))
 
